@@ -1,0 +1,3 @@
+Up two now there are two main tables _Ean_ and _Inventory_. In the _Ean_ table all items including the name and the eanId will be saved. The eanId is an international article number that identifies products. The _Inventory_ table includes every item that is or was in stock. With the `inDate` and `outDate` column the time of in stock and out of stock will be documented. Also it will be tracked how often an item was used until it gets deleted.
+
+A more detailed overview of the data structure can be found in the _Models_ directory. To open these files [Microsoft Visio](https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software) is required.
